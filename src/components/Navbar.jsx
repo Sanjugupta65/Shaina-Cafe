@@ -122,7 +122,7 @@ export default function Navbar({ onOpenReserve }) {
           
           <div>
             <span className="text-xs font-semibold text-[#583A85] bg-[#E1F4F7] px-3 py-1 rounded-full inline-block">
-              Opens 2 PM (Tue - Sun)
+              Opens 10 AM (Mon - Sun)
             </span>
           </div>
 
